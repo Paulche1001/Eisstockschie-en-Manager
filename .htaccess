@@ -1,0 +1,2 @@
+# Nur public/ darf als öffentliches Webverzeichnis verwendet werden.
+Require all denied

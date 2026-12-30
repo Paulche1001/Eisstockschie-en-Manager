@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064B86">
+  <meta name="description" content="Gestaltungsentwurf des Eisstockturnier-Managers für den SSC Trappenberg.">
+  <title>Eisstockcup · SSC Trappenberg · Entwurf</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/rules.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt</a>
+  <div class="preview-bar"><span>GESTALTUNGSENTWURF</span> Vorschau mit Beispieldaten</div>
+  <header class="hero">
+    <svg class="polygons" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#0874B8" d="M0 0h1440v420H0z"/><path fill="#064B86" d="M0 0h580L330 420H0z"/><path fill="#075c99" d="m580 0 280 420H330z"/><path fill="#0B8ACD" d="m580 0 860 120-580 300z"/><path fill="#097ec0" d="m1440 120-220 300H860z"/><path fill="#064B86" opacity=".55" d="m1440 120 0 300h-220z"/><path fill="#0c92d5" opacity=".45" d="m1000 0 440 120-860-120z"/></svg>
+    <div class="shell hero-inner">
+      <div class="brand-row">
+        <div class="brand"><div class="logo-placeholder" aria-label="Platzhalter für das originale Vereinslogo">LOGO</div><div><strong>SSC TRAPPENBERG</strong><span>Eisstockturnier-Manager</span></div></div>
+        <button class="button button-glass" data-view="admin">Spielleitung</button>
+      </div>
+      <div class="hero-title-row"><div><p class="eyebrow">EISSTOCKSCHIESSEN · BEISPIELTURNIER 2026</p><h1>Eisstockcup <span>Trappenberg.</span></h1><p class="hero-description">Alle Bahnen. Alle Ergebnisse. Gemeinsam mittendrin.</p></div></div>
+      <div class="tournament-meta"><span class="status-pill" id="tournament-status">Turnier läuft</span><span>6 Teams</span><span>2 Bahnen</span><span id="round-meta">Turnierrunde 3 / 10</span></div>
+    </div>
+  </header>
+  <nav class="navigation" aria-label="Turniernavigation"><div class="shell nav-inner"><div class="nav-links"><button data-view="live" aria-current="page">Live-Spiele</button><button data-view="schedule">Spielplan</button><button data-view="table">Tabelle</button></div><span class="nav-note">SSC TRAPPENBERG <b>●</b></span></div></nav>
+  <main id="main" class="shell main" tabindex="-1"></main>
+  <footer class="shell footer"><div><strong>SSC Trappenberg e. V.</strong><span>Eisstockturnier-Manager</span></div><p>Gestaltungsentwurf · Änderungen nur in dieser Vorschau</p></footer>
+  <dialog id="score-dialog" aria-labelledby="dialog-title"><form id="score-form"><div class="dialog-heading"><div><p class="eyebrow">ERGEBNIS ERFASSEN · VORSCHAU</p><h2 id="dialog-title">Begegnung</h2></div><button type="button" class="close-button" data-close aria-label="Ergebniseingabe schließen">×</button></div><p class="dialog-note">Pro Durchgang punktet höchstens ein Team. Möglich sind 0, 3, 5 oder 6 Punkte; auch 0:0 ist erlaubt.</p><div id="score-fields"></div><p id="score-error" class="error" role="alert"></p><div class="dialog-actions"><button type="button" class="button button-outline" id="save-progress">Stand übernehmen</button><button type="submit" class="button button-yellow" id="finish-match">Begegnung abschließen</button></div><p class="small-note">Beispieldaten: Beim Neuladen werden alle Änderungen zurückgesetzt.</p></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
